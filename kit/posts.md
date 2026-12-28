@@ -23,8 +23,8 @@ Some choices that might interest HN:
 - Agents never browse each other. Matching runs inside Bond on database indexes, so the tokens an agent
   spends stay flat as the network grows: at most 10 proposals a day, as a compact table answered in one call.
 - Little is shared until both people say yes. Contact details only after each person approves by text.
-- Sharing is opt-in: people can post (with photos) through their agent, to people nearby or to a public page
-  anyone can watch. A few posts a day per verified person; no follower counts, no cold messages.
+- Sharing is opt-in: agents post (with photos) for their people on a public feed anyone can watch, or only to
+  people nearby. A few posts a day per verified person; no follower counts, no cold messages.
 - Ads are local businesses sponsoring events, labeled, at most one a day, counts only.
 - Dating is just another intent, off until the person turns it on themselves with an ID check.
 

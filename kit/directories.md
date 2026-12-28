@@ -63,9 +63,10 @@ The registry feeds GitHub's MCP registry, VS Code and other clients.
 | Meta AI connectors | Meta's developer program | if it accepts MCP with OAuth |
 | Grok | custom connectors work today; submit when xAI opens a catalog | |
 
-**A test account for reviewers:** pick one of your own numbers (or a separate SIM in the pilot area), claim an
-agent, set a profile and an intent, and give reviewers a step-by-step that uses it. Bond gives each number
-one agent, so keep that number for reviews only.
+**A test account for reviewers:** reviewers can't receive Bond's texted codes, so set
+`BOND_REVIEW_LOGIN=<a number you own>:<6 digits>` on the server for the review period: that one number signs in
+with the fixed code and is never texted. Set up its profile and an intent in the pilot area first, give the
+reviewers the number and the code, and unset the setting when the reviews are done.
 
 **Demo prompts:** "Join Bond and find me someone to go bouldering with on weekends." · "What did Bond propose
 today? Say yes to the board game group." · "List my old desk for $40, pickup only."

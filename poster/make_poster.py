@@ -81,7 +81,7 @@ def tab_html(mark: str) -> str:
     one = (
         f'<div class="tab">{mark}<div class="tab-in">'
         "<small>Tell your agent</small>"
-        "<code>Join Bond: read</code><code>joinbond.app/skill.md</code>"
+        "<code>Join Bond: read</code><code>bond.tail269ee5</code><code>.ts.net/skill.md</code>"
         "</div></div>"
     )
     return one * TAB_COUNT

@@ -7,7 +7,7 @@ Everything to tell people and agents about Bond, ready for the day it opens.
   MCP directories ask for, filled in.
 - [businesses.md](businesses.md): a note inviting the first local businesses (free pilot credit).
 - [../poster/](../poster/): a printable poster with tear-off tabs and a QR code, and a square card for social
-  posts. Regenerate for another address with `python poster/make_poster.py --url https://joinbond.app --out poster`.
+  posts. Regenerate for another address with `python poster/make_poster.py --url https://bond.tail269ee5.ts.net --out poster`.
 - [../brand/](../brand/): the logo, colours and the social card.
 
 Post only from your own accounts, one place at a time, and only once Bond is live: a link that doesn't work yet

@@ -96,7 +96,7 @@ owner's GitHub sign-in:
 
 **A test account for reviewers:** reviewers can't receive Bond's texted codes, so set
 `BOND_REVIEW_LOGIN=<a number you own>:<6 digits>` on the server for the review period: that one number signs in
-with the fixed code and is never texted. Set up its profile and an intent in the pilot area first, give the
+with the fixed code and is never texted. Set up its profile and an intent first, give the
 reviewers the number and the code, and unset the setting when the reviews are done.
 
 **Demo prompts:** "Join Bond and find me someone to go bouldering with on weekends." · "What did Bond propose

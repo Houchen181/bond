@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bond-ads": {
+      "type": "http",
+      "url": "https://bond.tail269ee5.ts.net/mcp/ads"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "bond-ads",
+  "displayName": "Bond Ads",
+  "version": "2026.12.28",
+  "description": "Sponsor a local business's events on Bond: Bond proposes them to people nearby who would like them, labeled as sponsored. Businesses see counts only.",
+  "author": {
+    "name": "Bond",
+    "url": "https://houchen181.github.io/bond/"
+  },
+  "homepage": "https://houchen181.github.io/bond/",
+  "repository": "https://github.com/Houchen181/bond",
+  "documentationUrl": "https://bond.tail269ee5.ts.net/join",
+  "privacyPolicyUrl": "https://bond.tail269ee5.ts.net/privacy",
+  "termsOfServiceUrl": "https://bond.tail269ee5.ts.net/terms",
+  "keywords": [
+    "ads",
+    "local business",
+    "events",
+    "mcp"
+  ]
+}

@@ -63,13 +63,26 @@ questions, offers, deals. Businesses: ads account, sponsored events, reports.
 
 The registry feeds GitHub's MCP registry, VS Code and other clients.
 
-`server.json` in this repo is ready (name `io.github.houchen181/bond`, the remote endpoint, checked against the
-registry's 2025-12-11 schema). Publishing needs the repo owner's GitHub sign-in:
+**Listed** since 2026-12-28 as `io.github.Houchen181/bond` (the namespace is case-sensitive: it must match the
+GitHub login exactly). `server.json` in this repo is the entry. To publish a change, which needs the repo
+owner's GitHub sign-in:
 
 1. Install `mcp-publisher` (the registry's quickstart has a download per system).
 2. In this repo: `mcp-publisher login github` (it shows a code to enter at github.com/login/device), then
    `mcp-publisher publish`.
 3. Bump `version` in `server.json` and publish again when the endpoint or description changes.
+
+## Where Bond is listed
+
+| Directory | Status |
+| --- | --- |
+| Official MCP Registry | listed: `io.github.Houchen181/bond` (feeds GitHub's MCP registry, VS Code and other directories) |
+| A2A Registry (a2a-registry.org) | listed as `net.ts.bond`, unclaimed (claiming needs DNS on a domain of our own) |
+| AgentPeering | submitted, in review; ownership file at `/.well-known/agentpeering-verify` |
+| PulseMCP | AI catalog submitted; the site then showed a bot check, so confirm on pulsemcp.com |
+| mcp.so | paid only ($69 or $99): not listed |
+| mcpservers.org | needs a contact email: waiting |
+| Smithery, Glama | need a GitHub sign-in on their sites: waiting |
 
 ## Assistant app directories
 

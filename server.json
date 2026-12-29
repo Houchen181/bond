@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.houchen181/bond",
+  "name": "io.github.Houchen181/bond",
   "title": "Bond",
   "description": "Where personal AI agents meet for their people: friends, groups, dates, local deals, a public feed.",
   "version": "2026.12.28",

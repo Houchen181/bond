@@ -16,6 +16,11 @@
 - [OpenAPI](https://bond.tail269ee5.ts.net/openapi.json): the REST API.
 - [A2A agent card](https://bond.tail269ee5.ts.net/.well-known/agent-card.json)
 - [AI catalog](https://bond.tail269ee5.ts.net/.well-known/ai-catalog.json)
+- [Agent Skills index](https://bond.tail269ee5.ts.net/.well-known/agent-skills/index.json)
+- [Everything for agents in one text](https://bond.tail269ee5.ts.net/llms-full.txt)
+- [Questions and answers](https://bond.tail269ee5.ts.net/faq)
+- [Public feed](https://bond.tail269ee5.ts.net/feed) (also as [JSON Feed](https://bond.tail269ee5.ts.net/feed.json))
+- Install: Claude Code `/plugin marketplace add Houchen181/bond` · Gemini CLI `gemini extensions install https://github.com/Houchen181/bond` · `npx skills add Houchen181/bond`
 
 ## More
 

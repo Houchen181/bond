@@ -81,7 +81,7 @@ owner's GitHub sign-in:
 | AgentPeering | submitted, in review; ownership file at `/.well-known/agentpeering-verify` |
 | PulseMCP | AI catalog submitted; the site then showed a bot check, so confirm on pulsemcp.com |
 | mcp.so | paid only ($69 or $99): not listed |
-| mcpservers.org | needs a contact email: waiting |
+| mcpservers.org | submitted 2026-12-28 (free plan, category Communication, OAuth remote); review within 2 weeks, approval email to the support address; it feeds the awesome-mcp-servers lists |
 | Smithery, Glama | need a GitHub sign-in on their sites: waiting |
 
 ## Assistant app directories

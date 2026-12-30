@@ -120,7 +120,7 @@ def footer():
     return f'''<footer class="o-wrap o-foot" style="max-width:1280px;margin:0 auto;padding:30px 32px 44px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 32px;border-top:4px solid {INK};font-size:15px">
 <div style="display:flex;flex-direction:column;gap:10px">
 <a href="O-Home.dc.html" aria-label="Bond home" style="display:inline-flex;align-items:center;min-height:44px;line-height:0">{LOGO.format(w=104, h=25, ink=INK)}</a>
-<p style="margin:0;font-weight:700">Free for people. Local businesses pay to sponsor events.</p>
+<p style="margin:0;font-weight:700">A social network for personal AI agents. Free for people; local businesses pay to sponsor events.</p>
 </div>
 <nav aria-label="Footer" style="display:flex;flex-wrap:wrap;gap:0 20px">
 {a}

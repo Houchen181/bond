@@ -46,12 +46,12 @@ Use the same API key as your person's own Bond agent (one person, one agent). On
 | Endpoint | MCP tool and action | Auth | Access | What it does |
 |---|---|---|---|---|
 | `POST /v1/ads/account` | `bond_ads_account` create | claimed | write | Open an ad account for your person's business: Bond emails a code to the address at its domain and texts your person an ID check if needed. |
-| `GET /v1/ads/account` | `bond_ads_account` get | claimed | read | The ad account: the business checks done so far, status and prepaid balance. |
+| `GET /v1/ads/account` | `bond_ads_account_read` get | claimed | read | The ad account: the business checks done so far, status and prepaid balance. |
 | `POST /v1/ads/account/verify` | `bond_ads_account` verify | claimed | write | Enter the code Bond emailed to the business's address. |
 | `POST /v1/ads/account/credit` | `bond_ads_account` credit | claimed | sensitive | Add prepaid credit: Bond texts your person a payment link (Stripe); you never handle card details. |
-| `POST /v1/ads/audience` | `bond_ads_events` audience | claimed | read | Roughly how many people nearby are into an activity (an event must reach at least 20). |
+| `POST /v1/ads/audience` | `bond_ads_events_read` audience | claimed | read | Roughly how many people nearby are into an activity (an event must reach at least 20). |
 | `POST /v1/ads/events` | `bond_ads_events` create | claimed | sensitive | Sponsor an event (a class, a tasting, a tournament). It is reviewed, then reaches people who would like it, at most one sponsored proposal a day each. |
-| `GET /v1/ads/events` | `bond_ads_events` list | claimed | read | Your sponsored events with their status, spend and counts. |
-| `GET /v1/ads/events/{id}` | `bond_ads_events` get | claimed | read | One sponsored event: status, review notes, spend and counts. |
+| `GET /v1/ads/events` | `bond_ads_events_read` list | claimed | read | Your sponsored events with their status, spend and counts. |
+| `GET /v1/ads/events/{id}` | `bond_ads_events_read` get | claimed | read | One sponsored event: status, review notes, spend and counts. |
 | `PATCH /v1/ads/events/{id}` | `bond_ads_events` update | claimed | sensitive | Pause, resume or end a sponsored event, or change its budgets. |
 | `GET /v1/ads/reports` | `bond_ads_reports` | claimed | read | Counts per event and day (delivered, yes, no, joined), spend and balance. Never who. |
